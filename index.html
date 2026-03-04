@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HealthLens - AI Disease Predictor</title>
+
+
+
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+
+<img  class=" logo"src="images/logo.png" alt="Health Lens Logo" width="450px">
+
+
+
+<div class="container">
+
+<h1>HealthLens</h1>
+
+
+<textarea id="symptoms" placeholder="Enter your symptoms (e.g. fever, cough, headache)"></textarea>
+
+
+<label>Select common  Symptoms:</label>
+
+<div class="select">
+        <select multiple size="6">
+  <option>Fever</option>
+  <option>Cough</option>
+  <option>Headache</option>
+  <option>Vomiting</option>
+  <option>Fatigue</option>
+  <option>Chest Pain</option>
+</select>
+</div>
+
+<br>
+
+<a href="result.html"><button onclick="predictDisease()">Analyze Symptoms</button></a>
+
+<div class="result" id="result"></div>
+
+
+
+
+
+
+</div><br><br>
+
+
+
+
+</body>
+</html>

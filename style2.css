@@ -1,0 +1,23 @@
+
+body{
+    background-color: rgb(131, 223, 223);
+}
+.result{
+    height: 500px;
+    width: 700px;
+    background-color: rgb(190, 184, 201);
+border: 2px dotted black;
+border-radius: 5%;
+padding-bottom: 150px;
+margin-top: 150px;
+margin-left: 600px;
+text-align: center;
+font-size: 20px;
+
+}
+.h2{
+    font-size: 60px;
+    color: crimson;
+    font-style: oblique;
+    text-align: center;
+}
